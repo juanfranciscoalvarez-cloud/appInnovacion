@@ -1,0 +1,60 @@
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+.menError {
+	color: #FF0000;
+        font-weight: bold;
+}
+.menInformativo {
+	color: #000066;
+}
+.estiloups {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+}
+.hformulario {
+	font-family: Verdana;
+	background-color: #FFFFFF;
+	font-size: 12px;
+	border: 1px solid #003366;
+}
+.htitulo {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-transform: uppercase;
+	background-color: #0099CC;
+
+}
+.htabla {
+	font-family: Verdana;
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	border: 0px solid #003366;
+	background-color: #FFFFF9;
+}
+.hencabezado {
+	font-family: Verdana;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	color: #000066;
+	text-transform: capitalize;
+	background-color: #00FFFF;
+}
+.hencabezado_buscar {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #000000;
+	text-transform: uppercase;
+	background-color: #CCFFFF;
+}
+.Estilo1 {	
+        color: #FF0000;
+	font-style: italic;
+}

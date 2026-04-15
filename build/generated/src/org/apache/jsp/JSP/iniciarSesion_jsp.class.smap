@@ -1,0 +1,15 @@
+SMAP
+iniciarSesion_jsp.java
+JSP
+*S JSP
+*F
++ 0 iniciarSesion.jsp
+JSP/iniciarSesion.jsp
++ 1 googlea.jsp
+JSP/googlea.jsp
+*L
+1,7:50
+5#1,24:57
+7#0,21:81
+27,46:102
+*E

@@ -1,0 +1,24 @@
+SMAP
+inicioSSC_jsp.java
+JSP
+*S JSP
+*F
++ 0 inicioSSC.jsp
+JSP/inicioSSC.jsp
++ 1 googlea.jsp
+JSP/googlea.jsp
++ 2 menu.jsp
+JSP/menu.jsp
+*L
+1,13:52
+5#1,24:65
+13#0,4:89
+1#2,6:93
+6:98
+7:99,3
+9,39:103
+47,3:142
+50,2:146
+51,2:148
+16#0,16:150
+*E

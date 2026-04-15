@@ -1,0 +1,14 @@
+# NetBeans
+nbprojectprivate
+
+# Compilados
+build
+dist
+.class
+.war
+
+# Logs
+.log
+
+# Config sensible (MUY IMPORTANTE)
+.properties
